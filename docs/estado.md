@@ -12,4 +12,4 @@ Este archivo es una referencia para coordinación y control de versiones, **no f
 
 La distribución semanal nominal es de **120 minutos de trabajo autónomo** en conjunto. S01 y S02 duran 90 minutos efectivos cada una. La Liga no influye en las calificaciones académicas.
 
-La vista HTML se ajusta editorialmente a lenguaje estudiantil. La rama `feature/b01-audio-video-links-20261201` incorpora enlaces al video de la Ley de Jakob y al episodio de Spotify del Bloque 01; quedan pendientes de validación independiente de Chat 07. GitHub Pages sigue sin activarse: los materiales HTML se consultan localmente desde el ZIP del repositorio.
+La vista HTML se ajusta editorialmente a lenguaje estudiantil. El PR #1 incorporó al repositorio los enlaces al video de la Ley de Jakob y al episodio de Spotify del Bloque 01, con dictamen independiente **PASS focal** de Chat 07 (checkpoint #006), limitado a la integración técnica y documental. GitHub Pages sigue sin activarse: los materiales HTML se consultan localmente desde el ZIP del repositorio.
