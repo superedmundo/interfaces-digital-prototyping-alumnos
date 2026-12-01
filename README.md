@@ -20,7 +20,7 @@ No tienes que instalar Git, Node.js ni Visual Studio Code para consultar las pá
 - [S01: guía del estudiante](sesiones/S01/guia-alumno.md)
 - [S02: guía del estudiante](sesiones/S02/dinamica-alumno.md)
 
-Los videos y episodios de podcast tienen espacios reservados en la interfaz y aparecerán cuando tu profesor comparta los recursos. Por ahora no se reciben tareas en estas páginas; tu profesor explicará dónde y cómo entregarlas.
+La vista previa de `web-preview/index.html` incluye enlaces al video «Cómo la Ley de Jakob conecta UI y UX» y al episodio «Bloque 01 — Sesión teórica» en Spotify. Son recursos opcionales; no añaden tareas. Por ahora no se reciben entregas en estas páginas; tu profesor explicará dónde y cómo entregarlas.
 
 ## Información de coordinación (no necesaria para estudiar)
 
