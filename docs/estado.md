@@ -2,8 +2,8 @@
 
 Este archivo es una referencia para coordinación y control de versiones, **no forma parte de las actividades de aprendizaje del estudiante**.
 
-- Línea base de main antes del PR #2: S01 alumno v0.2 y S02 alumno v0.3. El PR #2 propone actualizar el paquete del alumno a S01 v0.5 y S02 v0.5, e incorporar el cuestionario original actualizado, la ficha accesible A/B y ambos PNG.
-- QA independiente D-067: **CONFORME** solo para el alcance editorial y estático H07/H08; no equivale a QA general de aula.
+- Línea base de `main` antes del PR #2: S01 alumno v0.2 y S02 alumno v0.3. El PR #2 fue integrado en `main`: paquete estudiantil S01 v0.5 y S02 v0.5, cuestionario de preparación, ficha accesible A/B y ambos PNG. Merge commit: `4a4c5e25d9f76921338572bc87ca1915899bad9a`.
+- QA independiente de Chat 07: PASS focal para el candidato del paquete B01, incluida la revisión incremental y cierre focal del PR #2 (checkpoint #012). Este resultado se limita a los controles revisados; no equivale a QA general de aula ni a autorización para impartir el curso.
 - D-068: reglas de la Liga P-08, S01 2 puntos porcentuales individuales, S02 3 grupales, ausencias/recuperación y arquitectura futura Classroom **APROBADAS** documentalmente.
 - Rúbricas S01 v0.1 y S02 v0.2 D-049: instrumentos de referencia sin autorización para emitir notas reales.
 - Gate B Figma: PASS técnico histórico D-044. Gate C, accesos de estudiantes a sus cinco espacios y QA de aula permanecen pendientes.
