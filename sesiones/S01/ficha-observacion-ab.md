@@ -55,11 +55,11 @@ Si faltaste, emplea el mismo kit y registra la comparación como reposición de 
 
 
 ## CARGA Y OTRAS ACTIVIDADES
-Estos 20 minutos REEMPLAZAN íntegramente la instrucción histórica «elige dos apps y compáralas» de WO-002. No se suman como nuevo deber. La preparación semanal nominal continúa 25 lectura +20 observación A/B +15 microinvestigación curada +15 cuestionario original +25 Figma +20 margen = 120 min.
+Esta comparación usa las dos pantallas suministradas en esta ficha y ocupa 20 minutos del presupuesto semanal total. No hace falta analizar otras aplicaciones. La preparación semanal nominal continúa 25 min de lectura +20 de observación A/B +15 de microinvestigación curada +15 de cuestionario +25 de Figma +20 de margen = 120 min.
 
 
 ## PROCEDENCIA, DERECHOS Y CONTROL DE VERSIONES
-Material gráfico y redacción ORIGINALES de Chat 02 para el piloto IDP B01, generados el 03/12/2026 mediante composición SVG de textos y figuras, rasterizados a PNG; ningún logo de terceros, imagen con derechos reservados, contenido de Udemy, dato real de estudiantes o interfaz comercial copiada.
+Material gráfico y redacción originales para esta actividad, generados mediante composición de textos y figuras. No contienen logos de terceros, imágenes con derechos reservados, datos reales de estudiantes ni copias de interfaces comerciales.
 Fuente de imágenes: SVGS originales 390×844; PNG 780×1688. Integridad en MANIFEST del ZIP:
 A PNG SHA-256: 085090eb2bb8a974afa8c6881b0aca8f8f43ee7e13b9015af8b89185781c0071.
 B PNG SHA-256: f96aef0d2c985ab188e98cda7f04515dc8687d985b42ec04e671f16e9a323604.

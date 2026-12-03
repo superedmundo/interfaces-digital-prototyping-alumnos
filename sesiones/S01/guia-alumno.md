@@ -6,7 +6,7 @@ Antes de la clase estudiaré qué son UI, UX, la Ley de Jakob y las convenciones
 
 
 ## ACLARACIÓN IMPORTANTE: UNA SOLA RUTA
-Esta guía sustituye las consignas antiguas de observación e investigación de WO-002. Si tienes una copia del material histórico «S01 — Guía del alumno: lectura e investigación individual», lee únicamente su propósito y sus cuatro secciones «LECTURA ORIGINAL»; sus apartados «ACTIVIDAD 1», «ACTIVIDAD 2» y «ENTREGA PREVISTA» NO SE REALIZAN en este piloto. Para evitar confusión, las cuatro partes de lectura están adaptadas e incorporadas aquí: NO necesitas abrir la guía histórica. No elijas dos apps reales ni busques fuentes por tu cuenta para reemplazar A/B; no contestes dos cuestionarios ni hagas dos entregas. La indicación final antigua del cuestionario sobre entregas remite a la guía histórica y no añade obligaciones: prevalece la ruta de este documento.
+Esta guía reúne en un solo lugar la lectura, la observación de las pantallas A/B, la microinvestigación y la ruta del cuestionario para S01. No elijas otras aplicaciones ni fuentes para reemplazar el material suministrado. Responde una sola vez el cuestionario y realiza una sola entrega según los momentos indicados en esta guía.
 
 
 ## PLAN DE PREPARACIÓN SEMANAL (120 MINUTOS TOTALES, NO ADICIONALES)
@@ -69,7 +69,7 @@ Figura B. Variante visual B de «Cartelera CUAAD».
 Descripción textual equivalente B: pantalla móvil vertical con cabecera beige «Agenda del campus» y subtítulo «Cartelera CUAAD · Simulación ficticia»; campo «¿Qué te interesa?»; encabezado «Actividades disponibles» y filtros Esta semana, Talleres y Cultura. Una tarjeta blanca presenta primero «VIERNES · 16:30», después «Clínica de video», «Sala Prisma» y «Acceso libre», con figura geométrica abstracta verde y botón visual «Consultar actividad». Nota inferior de práctica. No es una app funcional.
 
 
-Si no puedes ver las imágenes, usa las descripciones anteriores para analizar los mismos contenidos. La versión que llegue a estudiantes tendrá A.png y B.png descargables EN EL MISMO PAQUETE de materiales de Bloque 01. Hasta que Dirección autorice esa distribución, esta copia permanece privada y los enlaces de Drive del profesorado NO son un medio de acceso estudiantil validado.
+Si no puedes ver las imágenes, usa las descripciones anteriores para analizar los mismos contenidos. Las imágenes A y B se descargan desde esta misma carpeta y la ficha accesible se incluye en el paquete del curso.
 
 
 ## CONSIGNA ÚNICA A/B
@@ -114,7 +114,7 @@ Utiliza el margen para resolver acceso técnico, conservar tu hoja única de pre
 55–75: RETO INDIVIDUAL REPARAR «MINI LIBRETA» (20 minutos).
 75–85: mostrar evidencias y justificar decisiones individualmente.
 85–90: salida reflexiva y dudas de recuperación.
-## SUMA DOCUMENTAL: 10+10+10+25+20+10+5 = 90 minutos. Estos tiempos son propuesta para validación, NO prueba de aula.
+## SUMA: 10+10+10+25+20+10+5 = 90 minutos efectivos. Si necesitas más tiempo o apoyo para acceder a los materiales, consúltalo con el profesor.
 
 
 ## RETO 1 — CREAR «ESTANTE DE LECTURA»

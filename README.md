@@ -14,4 +14,4 @@ Las pantallas A/B descargables se encuentran en `sesiones/S01/assets/`. La ficha
 
 Descarga el ZIP del repositorio, descomprímelo y abre `web-preview/index.html` en tu navegador. La vista local no requiere instalar Git, Node.js ni Visual Studio Code. Los recursos externos requieren internet.
 
-El video y el podcast del Bloque 01 son opcionales y no agregan tarea. Las actividades de Classroom y el acceso a los archivos Figma se habilitan por indicación del profesor. GitHub Pages no está activado.
+El video y el podcast del Bloque 01 son opcionales y no agregan tarea. Las actividades de Classroom y el acceso a los archivos Figma se habilitan por indicación del profesor.
