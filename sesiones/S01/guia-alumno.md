@@ -1,225 +1,160 @@
-# S01 — Alumno v0.2
+# S01 · Mi ruta de aprendizaje
 
- > **ESTADO EDITORIAL PAQ-B01 D-056:** S01 v0.2 (D-042) y S02 v0.2 (D-055) aceptadas documentalmente. Rúbricas D-049 recibidas como BORRADORES, sin autorización para calificar. Gate B histórico técnico D-044; Gate C y verificación de aula pendientes. Sin publicación, Pages, Classroom ni IA. El contenido original bajo esta cabecera conserva notas históricas.
 
+## QUÉ VOY A APRENDER Y HACER
+Antes de la clase estudiaré qué son UI, UX, la Ley de Jakob y las convenciones; observaré las DOS pantallas de la misma cartelera ficticia que proporciona el curso, realizaré una microinvestigación en fuentes seleccionadas y contestaré UNA SOLA VEZ el cuestionario existente. En clase crearé individualmente una pantalla «Estante de lectura» y repararé individualmente otra «Mini libreta», justificando decisiones en Figma. Yo analizo y construyo; el profesor me asesora cuando necesito ayuda y comprueba evidencias.
 
-INTERFACES DIGITAL FOR PROTOTYPING — DATI / CUAAD–UdeG
 
-S01 · Fundamentos de UI/UX, convenciones y decisiones en Figma
+## ACLARACIÓN IMPORTANTE: UNA SOLA RUTA
+Esta guía reúne en un solo lugar la lectura, la observación de las pantallas A/B, la microinvestigación y la ruta del cuestionario para S01. No elijas otras aplicaciones ni fuentes para reemplazar el material suministrado. Responde una sola vez el cuestionario y realiza una sola entrega según los momentos indicados en esta guía.
 
-GUÍA AUTÓNOMA DEL ALUMNO · v0.2 · 14 noviembre 2026
 
-WO IDP-WO-20261112-004 · Chat 02 · Ajuste D-031
+## PLAN DE PREPARACIÓN SEMANAL (120 MINUTOS TOTALES, NO ADICIONALES)
+Lectura propia UI/UX/Jakob: 25 minutos.
+Observación de las dos imágenes del curso A y B: 20 minutos (8 + 8 + 4).
+Microinvestigación con fuentes CURADAS: 15 minutos (5 + 10).
+Cuestionario S01 de diez reactivos YA EXISTENTE: 15 minutos, una sola aplicación.
+Repaso de Figma y acceso a tu archivo: 25 minutos.
+Margen para conexión, preparación y registrar dudas: 20 minutos.
+TOTAL NOMINAL = 25 + 20 + 15 + 15 + 25 + 20 = 120 minutos.
+El video y podcast oficiales son opcionales y, si los usas, SUSTITUYEN una parte de los 25 minutos de lectura; no son deberes adicionales. Los retos completos se realizan DENTRO de los 90 minutos presenciales de S01, no en casa.
 
-ESTADO: PROPUESTO — PENDIENTE DE DICTAMEN DOCUMENTAL DE DIRECCIÓN.
 
-Documento de preparación para revisión, NO publicado en Classroom, NO validado para impartirse. El acceso colaborativo Figma sigue sin verificarse. Es una sesión conceptual individual, no una competencia por equipos.
+## 1. LEO PARA COMPRENDER (25 MINUTOS)
 
-### PREGUNTA CENTRAL
 
-¿Puedes diseñar una pantalla que deje clara una tarea y luego mejorar otra explicando qué cambiaste, por qué lo hiciste y qué todavía no sabes?
+## PARTE 1. UNA INTERFAZ NO ES TODA LA EXPERIENCIA
+Imagina una cartelera ficticia con título «Actividades», un campo «Buscar», tarjetas de eventos y el control «Ver detalles». Esas palabras, elementos y su organización son parte de la interfaz de usuario (UI). La experiencia de usuario (UX) es más amplia: incluye si alguien encuentra el evento que buscaba, si los horarios son confiables, si comprende el proceso y qué ocurre después de pulsar el control.
+Una pantalla podría verse bonita, pero si anuncia un horario falso, la experiencia de asistir podría fallar. Una persona hipotética quizá necesite información clara para decidir. Es importante expresar «observo un control» como un hecho visible y «supongo que ayuda» como una hipótesis. Aquí no hemos probado nada con participantes reales.
 
-## 1. LO QUE VAS A LOGRAR
 
-S01-O1 [C1/C6]. Distinguir UI y UX en un ejemplo y explicar una consecuencia para quien usa la interfaz.
+## PARTE 2. LEY DE JAKOB: FAMILIARIDAD CON SENTIDO
+Las personas llegan a un producto con expectativas aprendidas de otros. Una lupa acompañada de «Buscar» suele sugerir búsqueda; «Guardar» suele sugerir conservar algo. La Ley de Jakob invita a aprovechar patrones familiares cuando facilitan una tarea, no a copiar todo ni a garantizar que todo usuario comprenderá la pantalla.
+En un caso inventado, cambiar «Buscar» por un símbolo desconocido llamado «Explorar ecosistemas» podría exigir más interpretación a quien solo quiere localizar un concierto. Eso es una hipótesis razonable, no un resultado medido. Las expectativas pueden variar entre contextos y personas; un patrón puede cambiar si existe una buena razón comunicada claramente.
 
-S01-O2 [C1]. Señalar tarea, usuario supuesto y una dificultad posible sin fingir evidencia de usuarios.
 
-S01-O3 [C1/C3/C6]. Identificar y justificar al menos tres convenciones básicas que ayuden a realizar la tarea.
+## PARTE 3. TRES LENTES PARA OBSERVAR
+Etiquetas: las palabras deben permitir anticipar qué acción se ofrece; «Ver detalles» puede resultar más específico que «Hacer magia».
+Coherencia interna: dentro de la misma app, una etiqueta debería conservar su significado cuando la función es la misma; «Guardar evento» no debería indicar «borrar» en otra pantalla sin una explicación.
+Familiaridad externa: patrones conocidos en otras apps pueden facilitar el reconocimiento; una lupa puede orientar, pero si el símbolo es ambiguo, acompañarlo de texto puede ayudar.
+No respondas solamente «me gusta» o «se ve profesional». Justifica cómo una decisión podría facilitar la tarea del usuario supuesto. No se pide Gestalt formal, WCAG ni pruebas de usabilidad en S01.
 
-S01-O4 [C3]. Crear o modificar un Frame móvil en Figma con al menos cuatro capas nativas, nombradas y seleccionables.
 
-S01-O5 [C1/C3/C6]. Diseñar una primera pantalla con información y acción principal inteligibles; defender al menos dos decisiones.
+## PARTE 4. UNA PANTALLA, DOS TIPOS DE ARGUMENTOS
+Caso ficticio «Mi Taller»: aparece «Tareas de hoy», tarjeta «Modelo 3D — Entregar el viernes» y botón «Marcar como terminado». Argumento UI: el verbo anuncia una acción y aparece cerca de la tarea correspondiente. Argumento UX hipotético: si la acción guarda realmente el avance, la persona podría sentir mayor control, pero la pantalla estática no demuestra esa consecuencia.
+Caso ficticio «Museo de Bolsillo»: la pantalla tiene dos controles «Entrar» y «Comenzar» sin aclarar sus diferencias. Observable: existen dos etiquetas distintas. Hipótesis: alguien que intenta iniciar un recorrido podría dudar. Pregunta futura: ¿cómo interpreta cada control una persona al usarlo? No afirmes que todos se confundirían sin comprobarlo.
 
-S01-O6 [C1/C6]. Reconocer una incertidumbre o límite que sería necesario comprobar después.
 
-Aquí no hacen falta Auto Layout, componentes, variantes, navegación, interacciones funcionales, WCAG formal, entrevistas, React Native ni programación.
+## AUTOORIENTACIÓN (INCLUIDA EN LA LECTURA, NO ES OTRA TAREA)
+Al terminar, formula mentalmente: ¿qué puedo señalar como parte de UI? ¿qué consecuencia sería UX solamente POSIBLE? ¿qué patrón se reconoce y por qué? Si algo no queda claro, guarda una duda breve para pedir asesoría.
 
-## 2. PREPARACIÓN PREVIA: NO REPITAS LO QUE YA HICISTE
 
-Si completaste la guía de lectura, observación y microinvestigación de WO-002, ya tienes las bases. No hay nueva lectura ni cuestionario. Consulta la guía original cuando quieras recordar un concepto: [recurso Drive reservado; Classroom pendiente]
+## 2. OBSERVO DOS PANTALLAS SUMINISTRADAS POR EL CURSO (20 MINUTOS)
+Estas son DOS VARIANTES VISUALES de una ÚNICA aplicación ficticia «Cartelera CUAAD», NO dos aplicaciones reales. No son prototipos navegables ni archivos Figma nativos. Ambas muestran el MISMO evento inventado «Clínica de video», viernes 16:30, sede Sala Prisma, acceso libre. Tu tarea hipotética es localizar esos datos y decidir si consultar la información ampliada del evento. Nadie debe inventar datos, entrevistas o resultados de uso.
 
-Cuestionario de preparación ya previsto por WO-002, sin claves: [recurso Drive reservado; Classroom pendiente]
 
-Sabemos que tu grupo ya ha utilizado Figma. Por eso en la clase nos centraremos en elegir, justificar y mejorar decisiones, no en una capacitación extensa de botones y atajos. Si necesitas recordar herramientas, consulta la ruta de ayuda del apartado 10.
+## INTERFAZ A — IMAGEN Y DESCRIPCIÓN ACCESIBLE
 
-## 3. TRES IDEAS PARA TRABAJAR MEJOR
+![Interfaz A de Cartelera CUAAD: Clínica de video, viernes 16:30, Sala Prisma, acceso libre y botón visual «Ver ficha». No es interactiva.](assets/cartelera-a.png)
+  
+Figura A. Variante visual A de «Cartelera CUAAD».
+Descripción textual equivalente A: pantalla móvil vertical con cabecera azul oscuro «Cartelera CUAAD» y nota de simulación académica; campo «Buscar actividad»; encabezado «Explora la agenda» y categorías visuales Agenda, Arte y Diseño. Una tarjeta blanca con ilustración geométrica abstracta azul contiene «ACTIVIDAD DESTACADA», «Clínica de video», «Viernes · 16:30», «Sala Prisma», «Acceso libre» y botón visual «Ver ficha». Una nota inferior invita a consultar más información. Nada se puede pulsar realmente en este PNG.
 
-UI es la parte de una interfaz que puedes observar: títulos, textos, figuras, tarjetas, etiquetas, botones visuales y su organización. UX se refiere a la experiencia al intentar cumplir una tarea: comprender qué hacer, recibir información correcta y alcanzar un resultado. Ver un botón claro no demuestra que funcione ni que quienes lo usan completen su tarea. En S01 solo diseñaremos pantallas estáticas.
 
-La Ley de Jakob propone considerar expectativas aprendidas en otras interfaces: quien ya conoce un patrón probablemente espera una función semejante. Esto orienta, pero no sustituye observaciones reales. Tres convenciones introductorias que puedes razonar son: llamar una acción por lo que hace («Leer sinopsis»), agrupar datos relacionados dentro de una tarjeta, y conservar el mismo significado de una etiqueta en toda la pantalla. No basta escribir «es convencional»: debes explicar cómo ayuda a la tarea.
+## INTERFAZ B — IMAGEN Y DESCRIPCIÓN ACCESIBLE
 
-Un diagnóstico responsable contiene tres capas de razonamiento: OBSERVO («el texto ‘Materiales’ aparece después de los pasos»); SUPONGO («quien comienza la tarea podría pasar por alto lo necesario»); COMPROBARÍA («preguntaría a una persona dónde buscaría los materiales antes de comenzar»). Lo tercero es pregunta futura, no prueba realizada.
+![Interfaz B de Cartelera CUAAD: Clínica de video, viernes 16:30, Sala Prisma, acceso libre y botón visual «Consultar actividad». No es interactiva.](assets/cartelera-b.png)
+  
+Figura B. Variante visual B de «Cartelera CUAAD».
+Descripción textual equivalente B: pantalla móvil vertical con cabecera beige «Agenda del campus» y subtítulo «Cartelera CUAAD · Simulación ficticia»; campo «¿Qué te interesa?»; encabezado «Actividades disponibles» y filtros Esta semana, Talleres y Cultura. Una tarjeta blanca presenta primero «VIERNES · 16:30», después «Clínica de video», «Sala Prisma» y «Acceso libre», con figura geométrica abstracta verde y botón visual «Consultar actividad». Nota inferior de práctica. No es una app funcional.
 
-## 4. MINI RECORDATORIO DE FIGMA (SOLO SI LO NECESITAS)
 
-Frame: contenedor de una pantalla móvil. Layer/capa: objeto editable dentro de ese Frame. Un texto y un rectángulo son dos capas, aunque juntos parezcan un botón. Layers: panel que permite seleccionar, nombrar y ordenar esos objetos. Los rectángulos pueden tapar textos si quedan encima. Atajos habituales: F Frame, R Rectángulo, T Texto; la interfaz o el idioma puede cambiar. No necesitas usar atajos si conoces otra forma de crear los objetos. Un PNG sirve como referencia visual, pero no demuestra cuatro capas nativas.
+Si no puedes ver las imágenes, usa las descripciones anteriores para analizar los mismos contenidos. Las imágenes A y B se descargan desde esta misma carpeta y la ficha accesible se incluye en el paquete del curso.
 
-Trabaja en TU archivo/espacio autorizado con permiso de edición, no en la demostración maestra. No compartas enlaces ni credenciales hasta que el profesor confirme el procedimiento seguro.
 
-## 5. DEMOSTRACIÓN DEL PROFESOR: MIRAR EL CAMBIO Y SU RAZÓN
+## CONSIGNA ÚNICA A/B
+Minutos 0–8: observa SOLO la pantalla A. Escribe tarea/usuario supuesto, dos etiquetas o controles visibles, una convención familiar con motivo y una dificultad POSIBLE.
+Minutos 8–16: observa SOLO la pantalla B. Responde las mismas cuestiones sin cambiar el evento.
+Minutos 16–20: compara cómo cada una presenta búsqueda, datos del evento y acción principal. Describe UNA diferencia observada, una hipótesis sobre su posible efecto y algo que aún faltaría comprobar. No designes «ganadora» basándote en gustos.
+Plantilla de tu misma hoja de preparación: «En A veo ___; en B veo ___; supondría ___ porque ___; para comprobarlo necesitaría ___». No necesitas una hoja de entrega extra ni capturas propias de apps reales.
 
-Caso ficticio «Técnicas de boceto»: una persona quiere comprender qué técnica está viendo antes de abrir su explicación.
 
-ANTES que el profesor mostrará en un esquema: encabezado genérico «Métodos»; un texto «5 min» separado de la técnica; la tarjeta «Rayado cruzado» aparece lejos de ese tiempo; acción visual «Abrir ficha».
+## 3. MICROINVESTIGO DENTRO DE FUENTES ELEGIDAS (15 MINUTOS)
+El material de consulta oficial es EXCLUSIVAMENTE uno de estos recursos preseleccionados:
+Fuente 1: «Jakob’s Law», Laws of UX, https://lawsofux.com/jakobs-law/
+Fuente 2: «Jakob’s Law of Internet User Experience», Nielsen Norman Group, https://www.nngroup.com/videos/jakobs-law-internet-ux/
+Alternativa sin web o con dificultad de video: la lectura de la PARTE 2 de esta misma guía. No hay que comprar libro, tomar clases de Udemy, escoger fuentes distintas ni navegar buscando ejemplos externos para esta actividad.
+Dedica hasta 5 minutos a revisar uno de los dos recursos, y 10 minutos a escribir 4–6 renglones QUE RESPONDAN SOLO ESTAS TRES PREGUNTAS:
+a) ¿Qué experiencia previa aprovecha una convención?
+b) ¿Por qué un patrón reconocible no demuestra por sí solo que una tarea se completó satisfactoriamente?
+c) Usando A y B, ¿cómo relacionas una diferencia visible con una HIPÓTESIS sin inventar un resultado con usuarios?
+Escribe el título/URL de la fuente o «Lectura interna, parte 2» si utilizaste la alternativa textual. No hagas además las cuatro preguntas antiguas de «Actividad 2»: esta es la ÚNICA microinvestigación del piloto y ocupa los mismos 15 minutos.
 
-DESPUÉS propuesto: título «Técnicas de boceto»; tarjeta con «Rayado cruzado» y «Duración aproximada: 5 min» juntos; acción «Ver explicación» visible.
 
-Observa dos decisiones: (1) aclarar qué contiene la pantalla sin inventar información; (2) poner el dato de duración junto a la técnica correspondiente. La etiqueta «Ver explicación» anticipa lo que se espera ver. No hemos probado que el cambio mejore la experiencia: eso todavía es una hipótesis. El docente explica; tú haces los dos retos de manera INDIVIDUAL.
+## 4. COMPRUEBO: CUESTIONARIO EXISTENTE, UNA SOLA VEZ (15 MINUTOS)
+Utiliza el cuestionario original preparado para S01 con sus DIEZ reactivos originales: seis preguntas de una opción (1–6), dos de seleccionar exactamente dos respuestas (7–8) y dos de respuesta corta (9–10). No se añade pregunta ni examen nuevo. El cuestionario no contiene claves de respuestas.
+RUTA ÚNICA PREVISTA (TODAVÍA NO HABILITADA): cuando el profesor active con autorización la futura actividad individual S01 de Google Classroom, encontrarás allí el cuestionario ORIGINAL de diez reactivos adjunto como Google Docs con la opción «Hacer una copia para cada alumno». Responde en TU copia personal editable, dentro de esa misma actividad. El documento histórico del cuestionario es una fuente editorial y no es un enlace de entrega para estudiantes.
+DOS MOMENTOS, UNA SOLA ENTREGA: ANTES de la sesión presencial S01 dedica los 15 minutos autónomos ya previstos a contestar el cuestionario en tu copia individual. Guarda las respuestas, pero NO pulses «Entregar» antes de la clase: al entregar podrías perder temporalmente la posibilidad de editar tu documento. En los primeros diez minutos presenciales comentarás solamente 2–3 respuestas YA contestadas, sin repetir el cuestionario. AL FINALIZAR S01, después de completar «Estante de lectura» y «Mini libreta», pulsa «Entregar» UNA SOLA VEZ en la misma actividad individual de Classroom, con tu cuestionario respondido y las evidencias de los dos retos. El cuestionario es autodiagnóstico FORMATIVO, SIN PUNTUACIÓN PROPIA: no genera tarea ni nota separada. Los 2 puntos porcentuales individuales asignados a S01 corresponden a sus evidencias evaluables y no se añade calificación para estas diez preguntas. IMPORTANTE: la actividad S01 de Classroom todavía NO EXISTE ni está disponible; estas instrucciones describen exclusivamente su funcionamiento FUTURO si se autoriza.
+Mientras respondes, detecta una duda sobre UI/UX (Q1–Q2), sobre Jakob/convenciones (Q3–Q5) o sobre observación/hipótesis (Q6/Q8). En clase solo recuperarás brevemente dos o tres ideas de tus respuestas; no habrá un segundo cuestionario ni corrección automática aquí.
 
-## 6. RETO 1 — CREAR UNA PANTALLA PROPIA EN FIGMA (25 MIN, INDIVIDUAL)
 
-Caso ficticio nuevo: «Estante de lectura». Una persona que dispone de unos minutos quiere decidir si consulta la reseña de un cuento corto.
+## 5. PREPARO FIGMA, SIN HACER TODAVÍA LOS RETOS (25 MINUTOS)
+Como ya has conocido Figma, verifica en tu entorno autorizado que localizas un Frame, el panel Layers, capas Text/Rectangle, selección, renombrado y guardado. Si no recuerdas algún paso, solicita guía al profesor. No edites el maestro, no uses contraseñas ajenas y no declares que una captura PNG acredita capas nativas. Si falta permiso, registra la incidencia sin atribuirla a un fallo de aprendizaje. «Estante de lectura» y «Mini libreta» se construirán DENTRO DE LOS 90 MINUTOS DE S01, no durante estos 25 minutos de preparación.
 
-DATOS DE TRABAJO (TODOS INVENTADOS): título del cuento «El jardín de papel»; categoría «Cuento breve»; tiempo estimado de lectura «8 min»; acción principal «Leer sinopsis». La pantalla NO muestra contenido real del cuento, no conecta a internet ni tiene una acción programada.
 
-Tu tarea no es reproducir un ejemplo perfecto, sino decidir cómo hacer comprensible la ficha de ese cuento.
+## 6. MARGEN PARA ACCESO Y UNA DUDA (20 MINUTOS)
+Utiliza el margen para resolver acceso técnico, conservar tu hoja única de preparación o escribir una duda específica en ella: «En la interfaz A/B o la lectura observé ___; supuse ___; intenté ___; necesito asesoría para ___». Si no requieres margen, no hay otra tarea que llenar. No hay una entrega nueva ni puntos adicionales.
 
-Pasos sugeridos:
 
-A. En una línea, escribe: «La persona hipotética quiere ______». Añade qué dato considera útil para decidir.
+## 7. EN EL AULA: 90 MINUTOS PRESENCIALES EFECTIVOS
+00–10: autodiagnóstico formativo con 2–3 respuestas YA trabajadas, sin segundo examen.
+10–20: atender dudas con la lectura, observaciones A/B y asesoría docente.
+20–30: preparar espacio Figma; microdemostración de procedimiento solo si se necesita.
+30–55: RETO INDIVIDUAL CREAR «ESTANTE DE LECTURA» (25 minutos).
+55–75: RETO INDIVIDUAL REPARAR «MINI LIBRETA» (20 minutos).
+75–85: mostrar evidencias y justificar decisiones individualmente.
+85–90: salida reflexiva y dudas de recuperación.
+## SUMA: 10+10+10+25+20+10+5 = 90 minutos efectivos. Si necesitas más tiempo o apoyo para acceder a los materiales, consúltalo con el profesor.
 
-B. En un archivo editable propio, crea un Frame de teléfono (el tamaño aproximado puede ser 390×844, no se exige medida exacta). Nómbralo «S01 / Estante de lectura».
 
-C. Organiza título de pantalla, tarjeta del cuento, categoría, duración y un ÚNICO botón visual «Leer sinopsis». Usa texto y rectángulos; no necesitas fotografías ni iconos.
+## RETO 1 — CREAR «ESTANTE DE LECTURA»
+Caso común y enteramente inventado: alguien quiere decidir si consulta la sinopsis de «El jardín de papel» (categoría «Cuento breve», tiempo de lectura «8 min»). Acción principal visual, NO funcional: «Leer sinopsis».
+En TU archivo autorizado diseña UNA pantalla estática con título, ficha de cuento, categoría, duración y acción legible. Define tarea y usuario supuesto. Crea un Frame y al menos CUATRO capas nativas de texto o forma nombradas, separadas y seleccionables. Identifica tres convenciones justificadas con la tarea y dos decisiones que puedas señalar visualmente. No copiarás una plantilla docente de solución, ni necesitarás Auto Layout, componentes, prototipo navegable o programación.
 
-D. Abre Layers y confirma como mínimo cuatro capas nativas identificables, por ejemplo «Título», «Cuento / nombre», «Cuento / duración», «Acción / etiqueta». Nómbralas con sentido.
 
-E. Identifica al menos tres convenciones observables y escribe por qué podrían ayudar: etiqueta de acción explícita, datos agrupados, coherencia entre el nombre y su función, u otras que puedas defender.
+## RETO 2 — REPARAR «MINI LIBRETA»
+Un caso DIFERENTE: alguien quiere seguir instrucciones para fabricar una mini libreta. Datos obligatorios invariables: materiales «3 hojas de papel y 1 clip»; paso 1 «Reúne las tres hojas»; paso 2 «Dóblalas por la mitad»; paso 3 «Sujétalas con el clip». Única acción visual extra: «Ver ejemplo», sin funcionamiento requerido.
+Pantalla ANTES (esquema original proporcionado, no de Figma ni de S02):
+«Mini libreta — guía rápida»
+«[2] Dóblalas por la mitad»
+«[3] Sujétalas con el clip»
+«Ver ejemplo»
+«[1] Reúne las tres hojas»
+«Materiales: 3 hojas de papel y 1 clip»
+Observa y anota al menos dos características que podrían dificultar la tarea. En tu propio archivo genera un Frame DESPUÉS usando las mismas informaciones, explica DOS cambios con razones y conserva una comparación antes/después (captura del esquema y Frame propio o recurso equivalente autorizado). Debes poder seleccionar cuatro capas nativas nombradas. No recibes respuestas modelo ni una clasificación de «mejor diseño». Formula una incertidumbre que necesitarías comprobar después. Este ejercicio es individual, no incluye roles de brigadas, votaciones ni Liga.
 
-F. Redacta dos decisiones que tomaste («Coloqué ___ cerca de ___ porque quien quiere ___ podría ___»). Si terminas antes, revisa claridad en vez de agregar funciones avanzadas.
 
-Producto del Reto 1: un Frame individual editable y una nota corta con tarea, tres convenciones y dos razones. El botón es VISUAL; no debe navegar.
+## 8. ASÍ DEMUESTRO LO QUE APRENDÍ
+E1 Comprensión: diferencio algo VISIBLE de UI, una consecuencia UX solo POSIBLE, usuario/tarea supuesto, tres convenciones razonadas y una incertidumbre.
+E2 Crear: demuestro «Estante de lectura» en un Frame editable con cuatro capas nativas, acción principal reconocible y dos decisiones vinculadas a la tarea.
+E3 Reparar: conservo ANTES, muestro DESPUÉS de «Mini libreta», señalo dos modificaciones razonadas y una pregunta futura.
+Las evidencias son las mismas previstas para S01. Una autodeclaración («lo entendí») no reemplaza mostrar el objeto editable ni justificarlo. Una captura sola NO prueba que el archivo contiene capas de Figma. El profesor conserva la valoración final según la política institucional y las rúbricas aprobadas; este documento no añade calificaciones, porcentajes, una entrega ni instrumento nuevo.
 
-## 7. RETO 2 — REPARAR OTRA PANTALLA, DISTINTA DEL RETO 1 (20 MIN, INDIVIDUAL)
 
-Caso original e independiente: «Mini libreta — guía rápida». Una persona desea seguir tres instrucciones para fabricar una mini libreta sencilla. No se trata de talleres, horarios, sedes, eventos ni fichas de actividad.
+## 9. AUTOEVALUACIÓN FORMATIVA, PISTAS Y ASESORÍA
+Marca para ti si logras: distinguir UI de UX; separar hecho/hipótesis; reconocer y justificar tres convenciones; mostrar Frame y cuatro capas; explicar dos decisiones del Reto 1; justificar dos cambios del Reto 2; describir una duda honesta.
+Cuando algo no sale: (1) vuelve a la consigna y a los datos asignados; (2) revisa Layers y el orden de objetos; (3) intenta una modificación reversible en TU archivo; (4) pregunta al profesor concretamente «intenté ___ y necesito apoyo en ___». El docente te ayuda a razonar, sin hacer el diseño por ti.
+No hay evaluación entre compañeros en S01. No inventes que ya entrevistaste usuarios; usa «observo», «supongo» y «comprobaría».
 
-DATOS CORRECTOS (NO LOS MODIFIQUES): materiales = 3 hojas de papel y 1 clip; paso 1 = «Reúne las tres hojas»; paso 2 = «Dóblalas por la mitad»; paso 3 = «Sujétalas con el clip». La única acción visual adicional es «Ver ejemplo», que NO necesita funcionar.
 
-PANTALLA ANTES — ESQUEMA PARA RECREAR (CON ERRORES DE ORGANIZACIÓN)
+## 10. ACCESIBILIDAD, AUSENCIA Y CONTINGENCIAS
+La lectura está íntegra en texto. Las dos imágenes A y B se acompañan de descripciones equivalentes; todos los datos, controles y diferencias se nombran, sin depender del color. Puedes usar zoom, lector de pantalla, teclado o copia textual impresa. Si A/B no se pueden mostrar/descargar, el profesorado deberá facilitar los mismos archivos autorizados o descripción equivalente antes de asignar la actividad.
+Si falla Figma, el boceto y árbol de capas en papel pueden documentar razonamiento PROVISIONAL, pero no acreditan cuatro capas digitales. Solicita al profesor recuperación con acceso legítimo. Si faltaste, recupera la misma sesión con los dos retos, sin duplicar lecturas/cuestionarios ya realizados ni imponer nuevos deberes a asistentes. No se aplican ceros automáticos por ausencia; el profesor determina la evidencia conforme a las reglas vigentes.
+Nunca compartas capturas con datos de terceros, credenciales o información personal; todos los casos son simulados.
 
-Título: Mini libreta — guía rápida
 
-[2] Dóblalas por la mitad
-
-[3] Sujétalas con el clip
-
-Botón visual: Ver ejemplo
-
-[1] Reúne las tres hojas
-
-Materiales: 3 hojas de papel y 1 clip
-
-El contenido es correcto, pero el orden mostrado puede dificultar seguir las indicaciones y el lector encuentra los materiales demasiado tarde. La pantalla original existe aquí como ESQUEMA TEXTUAL creado para esta guía, no como archivo Figma previamente preparado ni como pantalla de otro juego.
-
-Tu reparación:
-
-## 1) Antes de tocar Figma, anota al menos dos observaciones sobre el esquema y su consecuencia HIPOTÉTICA para quien intenta preparar la mini libreta.
-
-## 2) En TU propio archivo crea un nuevo Frame «S01 / Mini libreta — reparación». Reconstruye brevemente la disposición ANTES mediante cajas de texto y, si deseas, una forma para el botón. Puedes conservar la comparación mediante una captura simple sin datos personales y/o un segundo Frame duplicado propio; no se exige técnica avanzada de duplicación.
-
-## 3) Organiza un DESPUÉS que sitúe los materiales donde realmente ayuden antes de comenzar y presente los pasos en una secuencia legible 1 → 2 → 3. Puedes ubicar «Ver ejemplo» al final, como acción complementaria, sin inventar su funcionamiento.
-
-## 4) Comprueba que el Frame final tiene por lo menos cuatro capas nativas nombradas y editables. Mantén los datos correctos, sin añadir registro, pago, mapas o funciones nuevas.
-
-## 5) Señala DOS cambios propios: cada uno con «ANTES observé ___; DESPUÉS cambié ___; supongo que esto ayuda a ___ porque ___». Escribe una incertidumbre: «No sé si ___; lo comprobaría más adelante mediante ___».
-
-## 6) Guarda la comparación ANTES/DESPUÉS. Como fuente del antes puedes mostrar esta guía y tu anotación/captura; como después, el Frame propio editable.
-
-No hay equipos, roles, rondas, sorpresas, sellos ni puntos en este ejercicio. Nadie tiene que evaluar el diseño de un compañero.
-
-## 8. JUSTIFICAR DECISIONES Y RECONOCER LÍMITES (10 MIN)
-
-Entrega para revisión docente una nota individual con esta estructura:
-
-- UI frente a UX: «En mi pantalla puedo VER ___ (UI), y supongo que al intentar ___ podría ocurrir ___ (UX posible)».
-
-- Mi tarea y usuario supuesto: «Una persona que quiere ___ necesitaría ___».
-
-- Tres convenciones justificadas: «Convención A/B/C, qué señal observable la muestra y por qué ayuda al objetivo».
-
-- Reto 1: dos decisiones de diseño que puedas señalar en tu Frame.
-
-- Reto 2: dos modificaciones concretas del antes al después, con razón ligada a la secuencia o agrupación.
-
-- Incertidumbre: una sola duda real y cómo la comprobarías más adelante.
-
-No digas «probé con usuarios» si solo observaste tu boceto. No se valorará que hayas agregado más pantallas o colores.
-
-## 9. QUÉ EVIDENCIAS CONSERVAR
-
-E1: tu explicación breve UI/UX, tarea, usuario supuesto, tres convenciones e incertidumbre (S01-O1/O2/O3/O6).
-
-E2: Reto 1 «Estante de lectura» en tu Figma propio, Frame + al menos cuatro capas nativas editables y nombradas, acción clara y dos razones (S01-O4/O5).
-
-E3: Reto 2 «Mini libreta» con esquema/foto del antes, Frame editable del después y dos modificaciones justificadas; se enlaza a O2/O3/O4/O5/O6.
-
-Una captura del canvas sirve para recordar la apariencia, pero NO prueba por sí sola que haya capas editables; para eso el docente deberá poder inspeccionar Layers en el archivo autorizado. No hay actividad Classroom real, calificación, rúbrica ni enlace obligatorio de envío en este documento.
-
-## 10. PISTAS Y NIVELACIÓN SIN FRENAR A QUIEN YA SABE
-
-Pista inicial: pregúntate «¿qué quiere resolver la persona en esta pantalla?» antes de dibujar.
-
-Pista de organización: lee los textos en el orden visual en que aparecen. ¿Ese orden coincide con la secuencia de acciones que describen?
-
-Pista de selección: si la pantalla parece una sola imagen, crea capas de texto nativo; el resultado no depende de plugins ni imágenes externas.
-
-Pista de apilamiento: si un botón tapa su etiqueta, mueve la etiqueta encima del rectángulo en Layers.
-
-Pista de hipótesis: cambia «mejoré la UX» por «es posible que esta organización facilite ___; todavía no se ha comprobado».
-
-Si ya manejas Figma, pasa directo a diseñar y argumentar; si necesitas apoyo, usa los atajos F/R/T o el panel de herramientas, mira la mini guía de WO-003 [recurso Drive reservado; Classroom pendiente] y pide nivelación individual. No se exige usar funciones de sesiones posteriores.
-
-## 11. AUTOEVALUACIÓN SIN CALIFICACIÓN FORMAL
-
-- Expliqué UI y UX sin confundir apariencia con experiencia demostrada.
-
-- Distinguí lo visible, lo hipotético y lo que tendría que comprobar.
-
-- Di tres convenciones razonadas, no solo nombradas.
-
-- Construí una pantalla de lectura con objetivo y acción principal claros.
-
-- Puedo abrir el Frame y mostrar cuatro capas nativas seleccionables.
-
-- Reparé la guía de mini libreta sin cambiar los hechos ni inventar funcionalidades.
-
-- Presenté antes/después y dos modificaciones con sus motivos.
-
-- Identifiqué una limitación honesta de mi diseño.
-
-- Trabajé por mi cuenta, sin revisión de otros equipos ni votos.
-
-## 12. INCLUSIÓN, ACCESO Y CONTINGENCIA
-
-Puedes usar el idioma de Figma que tengas, escalas de pantalla o zoom y entrada por ratón, touchpad o teclado; los nombres de controles pueden variar. Las instrucciones están en texto para no depender exclusivamente de color, capturas o video. Las etiquetas deben ser legibles y distinguibles sin apoyarte solo en cambios cromáticos; esto es una buena práctica básica, NO evaluación WCAG ni C5 formal.
-
-Si Figma no abre o no tienes Can edit, no uses credenciales de otra persona ni modifiques el maestro. Haz ambos ejercicios con un esquema de papel o documento de texto, marca qué serían tus capas y conserva las razones y el antes/después. Esto es RESPALDO PROVISIONAL: no acredita cuatro capas Figma y tendrás que completar la evidencia digital cuando el docente resuelva el acceso autorizado. Si necesitas apoyo por una barrera de acceso, solicita una alternativa de representación equivalente para el razonamiento y acuerda cómo demostrar después la editabilidad.
-
-Si faltaste: trabaja autónomamente los apartados 3–9 con una distribución orientativa de hasta 90 minutos para RECUPERAR la sesión presencial; ese tiempo de reposición no se suma como deber regular de quienes sí asistieron. Conserva la práctica y pide al docente revisión diferida. No repitas actividades de WO-002 que ya resolviste.
-
-## 13. DISTRIBUCIÓN AUTÓNOMA NOMINAL SEMANAL
-
-Lo ya planificado por WO-002 es: lectura/reflexión 25 min + observación 20 + microinvestigación 15 + cuestionario 15 = 75 min. Ya existen. Quedan reservados 25 min de exploración/reacondicionamiento Figma (si ya sabes usar la herramienta, empléalos en revisar tus capas y preparar acceso, NO en volver a realizar los retos completos); además 20 min de margen técnico/entrega. Total semanal NOMINAL = 75 + 25 + 20 = 120 min. Los dos retos completos ocurren DENTRO de los 90 minutos efectivos de S01, no como tarea extra. Estos tiempos son una previsión, NO mediciones de estudiantes.
-
-## 14. REFERENCIAS
-
-Contrato académico S01-O1..O6: [recurso Drive reservado; Classroom pendiente]
-
-Preparación WO-002: [recurso Drive reservado; Classroom pendiente]
-
-Figma Help, Frames: https://help.figma.com/hc/en-us/articles/360041539473-Frames-in-Figma-Design
-
-Figma Help, Layers: https://help.figma.com/hc/en-us/articles/360040449873-Select-layers-and-objects
-
-Nielsen Norman Group, Jakob’s Law: https://www.nngroup.com/videos/jakobs-law-internet-ux/
-
-Laws of UX, Jakob’s Law: https://lawsofux.com/jakobs-law/
-
-No necesitas comprar Leyes de la UX ni acceder a cursos comerciales; aquí se ofrecen explicaciones originales. No edites referencias Figma del proyecto ni abras archivos de S02 para resolver estos retos.
-
-### CIERRE DE ESTADO
-
-Esta versión v0.2 es una propuesta documental sujeta al dictamen del Director 00, pruebas técnicas y QA independiente posterior. No declara S01 lista para aula ni acredita el funcionamiento de permisos o colaboración multiusuario.
+## 11. RECURSOS OPCIONALES DEL CURSO, SIN DEBER NUEVO
+Video B01: https://youtube.com/shorts/YZcHG6Ul1ik
+Podcast B01: https://open.spotify.com/episode/1Yz7qbUBVCOtckls3svQp9
+Ambos son apoyos seleccionados por el curso. Escucharlos/verlos es opcional y sustituye, si se eligen, parte del tiempo de lectura ya presupuestado; no sustituye las preguntas, el corpus A/B ni la evidencia de Figma.
 

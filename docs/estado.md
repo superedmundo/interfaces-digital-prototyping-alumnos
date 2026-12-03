@@ -2,7 +2,7 @@
 
 Este archivo es una referencia para coordinación y control de versiones, **no forma parte de las actividades de aprendizaje del estudiante**.
 
-- S01 alumno v0.2 D-042 y S02 alumno v0.3 D-063/D-064, sincronizadas en GitHub mediante D-066.
+- Línea base de main antes del PR #2: S01 alumno v0.2 y S02 alumno v0.3. El PR #2 propone actualizar el paquete del alumno a S01 v0.5 y S02 v0.5, e incorporar el cuestionario original actualizado, la ficha accesible A/B y ambos PNG.
 - QA independiente D-067: **CONFORME** solo para el alcance editorial y estático H07/H08; no equivale a QA general de aula.
 - D-068: reglas de la Liga P-08, S01 2 puntos porcentuales individuales, S02 3 grupales, ausencias/recuperación y arquitectura futura Classroom **APROBADAS** documentalmente.
 - Rúbricas S01 v0.1 y S02 v0.2 D-049: instrumentos de referencia sin autorización para emitir notas reales.
